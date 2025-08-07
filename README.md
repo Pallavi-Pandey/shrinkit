@@ -44,18 +44,13 @@ FastAPI provides automatic interactive API documentation. Once the server is run
 *   **Swagger UI:** [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 *   **ReDoc:** [http://127.0.0.1:8000/redoc](http://127.0.0.1:8000/redoc)
 
-## Running with Docker
+## Running with Docker Compose
 
-To run the application using Docker, follow these steps:
+To run the application and the PostgreSQL database together, use Docker Compose.
 
-1.  **Build the Docker image:**
+1.  **Build and start the services:**
     ```bash
-    docker build -t shrinkit .
+    docker-compose up --build
     ```
 
-2.  **Run the Docker container:**
-    ```bash
-    docker run -p 8000:8000 shrinkit
-    ```
-
-The application will be available at `http://localhost:8000`.
+This command will build the Docker image for the web application and start both the web and db services. The application will be available at `http://localhost:8000`.
