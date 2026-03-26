@@ -1,4 +1,4 @@
-# ShrinkIt - A FastAPI URL Shortener
+# Url Shortener Shrinkit
 
 This is a simple URL shortener application built with FastAPI.
 
